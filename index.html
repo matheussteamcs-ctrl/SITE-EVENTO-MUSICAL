@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Evento Musical</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Festival Canta Cantu</h1>
+    <p>O maior evento musical da Região!</p>
+    </header>
+    
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/1ZsKjZmgMMM?si=uh101jybQSSIroyq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <img src="cantacantu.png" alt="">
+
+    <section>
+    <h2>Horários dos Shows</h2>
+    <table>
+        <tr>
+            <th>Horário</th>
+            <th>Artista</th>
+            <th>Palco</th>
+        </tr>
+        <tr>
+            <td>18:00</td>
+            <td>Renan E Ray</td>
+            <td>Palco Principal</td>
+        </tr>
+        <tr>
+            <td>19:30</td>
+            <td>DJ Petroski</td>
+            <td>Palco Alternativo</td>
+        </tr>
+        <tr>
+            <td>21:00</td>
+            <td>Amado Batista</td>
+            <td>Palco Principal</td>
+        </tr>
+        <tr>
+            <td>22:30</td>
+            <td>DJ Gugga</td>
+            <td>Palco Alternativo</td>
+        </tr>
+    </table>
+    <br><br>
+    <form>
+        <label>Nome:</label>
+        <input type="text" name="nome" required>
+
+        <br><br>
+
+        <label>E-mail:</label>
+        <input type="email" name="email" required>
+
+        <br><br>
+
+        <label>Telefone:</label>
+        <input type="tel" name="telefone" required>
+
+        <p><strong>Tipo de Ingresso:</strong></p>
+        <input type="radio" name="ingresso" value="Pista" required> Pista<br>
+        <input type="radio" name="ingresso" value="VIP"> VIP<br>
+        <input type="radio" name="ingresso" value="Camarote"> Camarote<br><br>
+
+        <input type="checkbox" name="newsletter">
+        Receber atualizações por e-mail<br><br>
+
+        <button type="submit">Enviar Inscrição</button>
+    </form>
+    </section>
+</body>
+</html>
